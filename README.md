@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ascend
 
-## Getting Started
+AI-powered student productivity and placement management platform designed to help college students manage academics, preparation, and consistency from one unified dashboard.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Smart student dashboard
+- AI study planner
+- Placement application tracker
+- Productivity streak system
+- Personalized profile analytics
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+- Next.js
+- React
+- Tailwind CSS
+- TypeScript
+- Lucide React Icons
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Problem Statement
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+College students use fragmented tools for assignments, placement preparation, attendance tracking, and study planning, leading to missed deadlines, poor consistency, and inefficient workflows.
 
-## Deploy on Vercel
+Ascend solves this by creating a centralized productivity operating system for students.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Product Vision
+
+To create a unified student productivity ecosystem that combines academic management, placement preparation, and AI-powered planning into one seamless experience.
+
+---
+
+## Future Improvements
+
+- Real AI-generated schedules
+- Authentication system
+- Database integration
+- Mobile responsiveness
+- Calendar sync
+- Peer collaboration
+
+---
+
+## Author
+
+Nishika Roy
